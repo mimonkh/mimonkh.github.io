@@ -128,13 +128,17 @@
 
   function renderSkills() {
     var groups = D.skills.map(function (g) {
+      /* a group with a level shows the 3-step meter; a group without one (e.g. Security) shows none */
       var meter = "";
-      for (var i = 1; i <= 3; i++) meter += '<i class="' + (i <= g.level ? "on" : "") + '"></i>';
+      if (g.level) {
+        for (var i = 1; i <= 3; i++) meter += '<i class="' + (i <= g.level ? "on" : "") + '"></i>';
+        meter = '<span class="meter" aria-hidden="true">' + meter + "</span>";
+      }
       var items = g.items.map(function (it) {
-        return '<li><span class="skill__name">' + esc(it.name) + '</span><span class="skill__note">' + esc(t(it.note)) + "</span></li>";
+        return '<li><span class="skill__name">' + esc(t(it.name)) + '</span><span class="skill__note">' + esc(t(it.note)) + "</span></li>";
       }).join("");
-      return '<article class="card skillgroup skillgroup--' + g.level + '">' +
-        '<div class="skillgroup__head"><h3>' + esc(t(g.title)) + '</h3><span class="meter" aria-hidden="true">' + meter + "</span></div>" +
+      return '<article class="card skillgroup skillgroup--' + esc(g.key || g.level) + '">' +
+        '<div class="skillgroup__head"><h3>' + esc(t(g.title)) + "</h3>" + meter + "</div>" +
         "<ul>" + items + "</ul></article>";
     }).join("");
     var tools = D.tools.map(function (x) { return '<span class="chip">' + esc(x) + "</span>"; }).join("");
@@ -199,7 +203,8 @@
   function renderBackground() {
     function list(arr) {
       return "<ul class=\"facts\">" + arr.map(function (x) {
-        return '<li><span class="facts__title">' + esc(t(x.title || x.name)) + '</span><span class="facts__sub">' + esc(t(x.org || x.level)) + "</span></li>";
+        return '<li><span class="facts__title">' + esc(t(x.title || x.name)) + '</span><span class="facts__sub">' + esc(t(x.org || x.level)) + "</span>" +
+          (x.note ? '<span class="facts__note">' + esc(t(x.note)) + "</span>" : "") + "</li>";
       }).join("") + "</ul>";
     }
     $("#background").innerHTML = sectionHead("05", D.ui.backgroundTitle) +

@@ -16,11 +16,11 @@ window.PORTFOLIO = {
     about: {
       en: [
         "I’m a full-stack engineer based in Damascus, working remotely with teams in Iraq and the UAE. My core is the backend: designing APIs and PostgreSQL / MySQL schemas, securing them, and running them on Linux servers.",
-        "I take products all the way to the screen with React or Laravel dashboards and Flutter apps, and I care most about clean data models, fast queries and systems that keep running long after launch."
+        "I take products all the way to the screen with React or Laravel dashboards and Flutter apps, and I care most about clean data models, fast queries and systems that keep running long after launch. I also have a hands-on information security background: ethical hacking experience and ongoing security testing of web and mobile applications and servers, alongside full-stack development."
       ],
       ar: [
         "مهندس فول ستاك مقيم في دمشق، أعمل عن بُعد مع فرق في العراق والإمارات. تخصصي الأساسي هو الباك إند: تصميم الواجهات البرمجية ومخططات قواعد بيانات PostgreSQL وMySQL، وتأمينها، وتشغيلها على سيرفرات لينكس.",
-        "أوصل بالمنتج حتى الشاشة عبر لوحات تحكم React أو Laravel وتطبيقات Flutter، وأهتم أكثر شيء بنماذج بيانات نظيفة، واستعلامات سريعة، وأنظمة تبقى شغّالة بعد الإطلاق بوقت طويل."
+        "أوصل بالمنتج حتى الشاشة عبر لوحات تحكم React أو Laravel وتطبيقات Flutter، وأهتم أكثر شيء بنماذج بيانات نظيفة، واستعلامات سريعة، وأنظمة تبقى شغّالة بعد الإطلاق بوقت طويل. ولدي أيضاً خلفية عملية في أمن المعلومات: خبرة في الاختراق الأخلاقي واختبار أمان مستمر لتطبيقات الويب والموبايل والسيرفرات، إلى جانب تطوير الفول ستاك."
       ]
     },
     location: { en: "Damascus, Syria · works remotely", ar: "دمشق، سوريا · أعمل عن بُعد" },
@@ -70,6 +70,16 @@ window.PORTFOLIO = {
         { name: "React", note: { en: "Admin dashboards", ar: "لوحات تحكم" } },
         { name: "Firebase", note: "FCM · Auth" }
       ]
+    },
+    {
+      key: "security", // no level: shown without the meter
+      title: { en: "Security", ar: "أمن المعلومات" },
+      items: [
+        { name: "Burp Suite", note: { en: "Web & mobile app security testing", ar: "اختبار أمان تطبيقات الويب والموبايل" } },
+        { name: "Wireshark", note: { en: "Network monitoring", ar: "مراقبة الشبكة" } },
+        { name: "Wazuh", note: { en: "Security monitoring", ar: "المراقبة الأمنية" } },
+        { name: { en: "Vulnerability reporting", ar: "تقارير الثغرات" }, note: { en: "Security reports · backup management", ar: "تقارير أمنية · إدارة النسخ الاحتياطية" } }
+      ]
     }
   ],
   tools: ["TypeScript", "PHP", "REST APIs", "Prisma", "Drizzle ORM", "TypeORM", "JWT", "OAuth", "RabbitMQ", "MQTT", "FHIR", "Stripe", "Docker", "Nginx", "Git", "Turborepo"],
@@ -77,18 +87,42 @@ window.PORTFOLIO = {
   experience: [
     {
       role: { en: "Full-Stack Developer", ar: "مطوّر فول ستاك" },
+      company: "S-apps",
+      place: { en: "Damascus, Syria", ar: "دمشق، سوريا" },
+      period: { en: "Feb 2022 — Present", ar: "شباط 2022 — حتى الآن" },
+      points: {
+        en: [
+          "Design and build REST APIs with Node.js, TypeScript, Fastify, Prisma and PostgreSQL for production apps including SWIN, iShow, Ginco Construction, Al-Ajami and CrowdFunding.",
+          "Build backends for full products with React dashboards and Flutter apps: SWIN, Ginco Construction.",
+          "Design and optimise PostgreSQL schemas, queries and indexes for performance and scalability.",
+          "Implement JWT/OAuth auth, third-party API integrations, Redis caching and MQTT real-time messaging.",
+          "Perform security testing of mobile and web applications and company servers, alongside full-stack tasks.",
+          "Monitor network traffic and security with Wireshark, Burp Suite and Wazuh, and manage backups."
+        ],
+        ar: [
+          "تصميم وبناء واجهات REST باستخدام Node.js وTypeScript وFastify وPrisma وPostgreSQL لتطبيقات إنتاجية منها SWIN وiShow وGinco Construction والعجمي وCrowdFunding.",
+          "بناء الباك إند لمنتجات كاملة بلوحات تحكم React وتطبيقات Flutter: SWIN وGinco Construction.",
+          "تصميم مخططات PostgreSQL وتحسين الاستعلامات والفهارس للأداء وقابلية التوسع.",
+          "بناء مصادقة JWT/OAuth، وربط واجهات برمجية خارجية، وتخزين مؤقت بـ Redis، ومراسلة فورية بـ MQTT.",
+          "إجراء اختبارات أمان لتطبيقات الموبايل والويب ولسيرفرات الشركة، إلى جانب مهام الفول ستاك.",
+          "مراقبة حركة الشبكة والأمان باستخدام Wireshark وBurp Suite وWazuh، وإدارة النسخ الاحتياطية."
+        ]
+      }
+    },
+    {
+      role: { en: "Full-Stack Developer", ar: "مطوّر فول ستاك" },
       company: "Space Craft",
       place: { en: "Erbil, Iraq · Remote", ar: "أربيل، العراق · عن بُعد" },
       period: { en: "Oct 2025 — Nov 2026", ar: "تشرين الأول 2025 — تشرين الثاني 2026" },
       points: {
         en: [
-          "Built a full Hospital Information System (HIS) for an international hospital in Go and PostgreSQL, on the FHIR healthcare data standard.",
-          "Built WePadel and Sahati as full-stack Laravel applications: APIs, admin web dashboards and PostgreSQL databases powering their Flutter apps on Google Play.",
+          "Built a full Hospital Information System (HIS) for an international hospital operating in Iraq and abroad: Go services on PostgreSQL, FHIR-based healthcare data and a Web Components front end.",
+          "Built WePadel (padel clubs) and Sahati (health centers) as full-stack Laravel applications: APIs, admin web dashboards and PostgreSQL databases powering their Flutter apps on Google Play.",
           "Built backend services for the company’s mobile applications."
         ],
         ar: [
-          "بناء نظام معلومات مستشفى (HIS) متكامل لمستشفى دولي باستخدام Go وPostgreSQL ومعيار FHIR للبيانات الصحية.",
-          "بناء WePadel وصحتي كتطبيقات Laravel فول ستاك: واجهات برمجية ولوحات تحكم ويب وقواعد بيانات PostgreSQL تشغّل تطبيقاتهما المنشورة على Google Play.",
+          "بناء نظام معلومات مستشفى (HIS) متكامل لمستشفى دولي يعمل في العراق وخارجه: خدمات Go على PostgreSQL، وبيانات صحية وفق معيار FHIR، وواجهة مبنية بـ Web Components.",
+          "بناء WePadel (صالات البادل) وصحتي (المراكز الصحية) كتطبيقات Laravel فول ستاك: واجهات برمجية ولوحات تحكم ويب وقواعد بيانات PostgreSQL تشغّل تطبيقاتهما على Google Play.",
           "بناء خدمات الباك إند لتطبيقات الموبايل الخاصة بالشركة."
         ]
       }
@@ -99,25 +133,23 @@ window.PORTFOLIO = {
       place: { en: "Remote", ar: "عن بُعد" },
       period: { en: "2023 — 2024", ar: "2023 — 2024" },
       points: {
-        en: ["Delivered complete products end to end: Flutter mobile apps, Laravel backends and admin dashboards on PostgreSQL or MySQL."],
-        ar: ["تسليم منتجات كاملة من البداية للنهاية: تطبيقات Flutter، وباك إند Laravel، ولوحات تحكم إدارية مع PostgreSQL أو MySQL."]
+        en: ["Delivered complete products for multiple clients end to end: Flutter mobile apps, Laravel backends and admin dashboards on PostgreSQL or MySQL, from database design to deployment on Linux servers."],
+        ar: ["تسليم منتجات كاملة لعدة عملاء من البداية للنهاية: تطبيقات Flutter، وباك إند Laravel، ولوحات تحكم إدارية على PostgreSQL أو MySQL، من تصميم قاعدة البيانات حتى النشر على سيرفرات لينكس."]
       }
     },
     {
-      role: { en: "Backend Developer", ar: "مطوّر باك إند" },
-      company: "S-apps",
-      place: { en: "Damascus, Syria", ar: "دمشق، سوريا" },
-      period: { en: "Feb 2022 — Nov 2026", ar: "شباط 2022 — تشرين الثاني 2026" },
+      role: { en: "Ethical Hacker / Information Security Trainee", ar: "هاكر أخلاقي / متدرب في أمن المعلومات" },
+      company: "M.A.T (Modar Abbas Technology)",
+      place: { en: "Mazzeh, Damascus, Syria", ar: "المزة، دمشق، سوريا" },
+      period: { en: "Jun 2021 — Dec 2021", ar: "حزيران 2021 — كانون الأول 2021" },
       points: {
         en: [
-          "Designed and built REST APIs with Node.js, Fastify, Prisma and PostgreSQL for products including SWIN, iShow, Ginco Construction and Al-Ajami.",
-          "Designed and tuned PostgreSQL schemas, queries and indexes for performance and scale.",
-          "Implemented secure authentication (JWT, OAuth) and integrated third-party APIs."
+          "Tested websites for security vulnerabilities using Burp Suite.",
+          "Found real vulnerabilities during the tests and wrote security reports documenting the findings."
         ],
         ar: [
-          "تصميم وبناء واجهات REST باستخدام Node.js وFastify وPrisma وPostgreSQL لمنتجات منها SWIN وiShow وGinco والعجمي.",
-          "تصميم مخططات PostgreSQL وتحسين الاستعلامات والفهارس للأداء وقابلية التوسع.",
-          "بناء مصادقة آمنة (JWT وOAuth) وربط واجهات برمجية خارجية."
+          "اختبار مواقع الويب بحثاً عن ثغرات أمنية باستخدام Burp Suite.",
+          "اكتشاف ثغرات حقيقية خلال الاختبارات وكتابة تقارير أمنية توثّق النتائج."
         ]
       }
     },
@@ -125,7 +157,7 @@ window.PORTFOLIO = {
       role: { en: "IT Support", ar: "دعم تقني" },
       company: { en: "Syrian Family Planning Association", ar: "الجمعية السورية لتنظيم الأسرة" },
       place: { en: "Damascus, Syria", ar: "دمشق، سوريا" },
-      period: { en: "Feb 2020", ar: "شباط 2020" },
+      period: { en: "From Feb 2020", ar: "من شباط 2020" },
       points: { en: ["IT support for the organisation’s staff and systems."], ar: ["دعم تقني لموظفي الجمعية وأنظمتها."] }
     }
   ],
@@ -325,7 +357,11 @@ window.PORTFOLIO = {
   ],
   certifications: [
     { title: { en: "CCNA Routing & Switching (course)", ar: "CCNA Routing & Switching (دورة)" }, org: "Udemy" },
-    { title: { en: "Information Security", ar: "أمن المعلومات" }, org: "UNDP" },
+    {
+      title: { en: "Information Security Course", ar: "دورة أمن المعلومات" },
+      org: { en: "UNDP · Mar 2020 — Jul 2020 · official certificate", ar: "UNDP · آذار 2020 — تموز 2020 · شهادة رسمية" },
+      note: { en: "Networking fundamentals (CCNA level), attack types and tools, hands-on labs, Burp Suite.", ar: "أساسيات الشبكات (بمستوى CCNA)، أنواع الهجمات وأدواتها، مختبرات تطبيقية، Burp Suite." }
+    },
     { title: { en: "Oracle Database Administration (course)", ar: "إدارة قواعد بيانات Oracle (دورة)" }, org: { en: "In-house training", ar: "تدريب داخلي" } }
   ],
   languages: [
