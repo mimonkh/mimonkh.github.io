@@ -8,7 +8,7 @@
 window.PORTFOLIO = {
   profile: {
     name: { en: "Miemon Khateeb", ar: "ميمون الخطيب" },
-    role: { en: "Backend & Full-Stack Engineer", ar: "مهندس باك إند وفول ستاك" },
+    role: { en: "Full-Stack Engineer · Cybersecurity", ar: "مهندس فول ستاك · أمن سيبراني" },
     lead: {
       en: "I build reliable APIs, databases and the Linux servers they run on — then ship the web dashboards and Flutter apps on top of them. 5+ years delivering production systems for clients in Syria, Iraq and the UAE.",
       ar: "أبني واجهات برمجية (APIs) وقواعد بيانات موثوقة وسيرفرات لينكس التي تعمل عليها، ثم أُطلق فوقها لوحات تحكم ويب وتطبيقات Flutter. أكثر من 5 سنوات في تسليم أنظمة إنتاجية لعملاء في سوريا والعراق والإمارات."
