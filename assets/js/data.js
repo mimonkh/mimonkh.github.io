@@ -8,7 +8,7 @@
 window.PORTFOLIO = {
   profile: {
     name: { en: "Miemon Khateeb", ar: "ميمون الخطيب" },
-    role: { en: "Full-Stack Engineer · Cybersecurity", ar: "مهندس فول ستاك · أمن سيبراني" },
+    role: { en: "Full-Stack Engineer · Web & Mobile · Cybersecurity", ar: "مهندس فول ستاك · ويب وموبايل · أمن سيبراني" },
     lead: {
       en: "I build reliable APIs, databases and the Linux servers they run on, ship the web dashboards and Flutter apps on top of them, and test them for security vulnerabilities. 5+ years delivering production systems for clients in Syria, Iraq and the UAE.",
       ar: "أبني واجهات برمجية (APIs) وقواعد بيانات موثوقة وسيرفرات لينكس التي تعمل عليها، وأُطلق فوقها لوحات تحكم ويب وتطبيقات Flutter، وأختبرها أمنياً بحثاً عن الثغرات. أكثر من 5 سنوات في تسليم أنظمة إنتاجية لعملاء في سوريا والعراق والإمارات."

@@ -91,7 +91,10 @@
     var p = D.profile;
     $("#top").innerHTML =
       '<div class="hero__text">' +
-        '<p class="eyebrow"><span class="dot"></span>' + esc(t(p.role)) + "</p>" +
+        /* each part of the title stays whole; a line can only break before a "·" */
+        '<p class="eyebrow"><span class="dot"></span><span class="eyebrow__text">' +
+          t(p.role).split(" · ").map(function (part, i) { return '<span class="nw">' + (i ? "· " : "") + esc(part) + "</span>"; }).join(" ") +
+        "</span></p>" +
         '<h1 class="hero__name">' + esc(t(p.name)) + "</h1>" +
         '<p class="hero__lead">' + esc(t(p.lead)) + "</p>" +
         '<div class="hero__cta">' +

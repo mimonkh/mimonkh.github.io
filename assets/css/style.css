@@ -114,6 +114,8 @@ svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; s
   background: var(--accent-soft); padding: 6px 12px; border-radius: 999px; margin-bottom: 20px;
 }
 html[lang="ar"] .eyebrow { font-family: var(--font-ar); font-size: 14px; font-weight: 600; }
+.eyebrow__text { min-width: 0; }
+.eyebrow .nw { white-space: nowrap; }
 .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 22%, transparent); }
 .hero__name { font-size: clamp(40px, 6.2vw, 68px); line-height: 1.02; letter-spacing: -.035em; font-weight: 800; }
 html[lang="ar"] .hero__name { letter-spacing: 0; line-height: 1.2; font-weight: 700; }
@@ -308,6 +310,8 @@ a.plink:hover { border-color: var(--accent); color: var(--accent); }
   .wrap { padding-inline: 18px; }
   .grid, .skills, .bg { grid-template-columns: 1fr; }
   .hero__lead { font-size: 16.5px; }
+  .eyebrow { border-radius: 14px; align-items: flex-start; font-size: 12px; }
+  .eyebrow .dot { margin-top: 5px; }
   .hero__visual { display: none; }
   .hero { padding-top: 36px; }
   .section { padding-top: 64px; }
