@@ -86,7 +86,7 @@ window.PORTFOLIO = {
 
   experience: [
     {
-      role: { en: "Full-Stack Developer", ar: "مطوّر فول ستاك" },
+      role: { en: "Full-Stack Developer & Cybersecurity", ar: "مطوّر فول ستاك وأمن سيبراني" },
       company: "S-apps",
       place: { en: "Damascus, Syria", ar: "دمشق، سوريا" },
       period: { en: "Feb 2022 — Present", ar: "شباط 2022 — حتى الآن" },
@@ -157,7 +157,7 @@ window.PORTFOLIO = {
       role: { en: "IT Support", ar: "دعم تقني" },
       company: { en: "Syrian Family Planning Association", ar: "الجمعية السورية لتنظيم الأسرة" },
       place: { en: "Damascus, Syria", ar: "دمشق، سوريا" },
-      period: { en: "From Feb 2020", ar: "من شباط 2020" },
+      period: { en: "Feb 2020 — Feb 2021", ar: "شباط 2020 — شباط 2021" },
       points: { en: ["IT support for the organisation’s staff and systems."], ar: ["دعم تقني لموظفي الجمعية وأنظمتها."] }
     }
   ],
