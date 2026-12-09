@@ -359,7 +359,7 @@ window.PORTFOLIO = {
     { title: { en: "CCNA Routing & Switching (course)", ar: "CCNA Routing & Switching (دورة)" }, org: "Udemy" },
     {
       title: { en: "Information Security Course", ar: "دورة أمن المعلومات" },
-      org: { en: "UNDP · Mar 2020 — Jul 2020 · official certificate", ar: "UNDP · آذار 2020 — تموز 2020 · شهادة رسمية" },
+      org: { en: "UNDP · Oct 2021 — Jan 2022 · official certificate", ar: "UNDP · تشرين الأول 2021 — كانون الثاني 2022 · شهادة رسمية" },
       note: { en: "Networking fundamentals (CCNA level), attack types and tools, hands-on labs, Burp Suite.", ar: "أساسيات الشبكات (بمستوى CCNA)، أنواع الهجمات وأدواتها، مختبرات تطبيقية، Burp Suite." }
     },
     { title: { en: "Oracle Database Administration (course)", ar: "إدارة قواعد بيانات Oracle (دورة)" }, org: { en: "In-house training", ar: "تدريب داخلي" } }
